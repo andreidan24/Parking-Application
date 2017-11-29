@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="utf-8"></meta>
+<title>Home | FortechParking</title>
+<link rel="shortcut Icon" href="../images/ico/favicon.png"></link>
+<link rel="stylesheet" href="../loadingmask/jquery.mloading.css"></link>
+<link href="../css/bootstrap.min.css" rel="stylesheet"></link>
+<link rel="stylesheet" href="../css/font-awesome.min.css"></link>
+<link href="../css/main.css" rel="stylesheet"></link>
+<link rel="stylesheet" type="text/css"
+	href="http://cdn.datatables.net/1.10.15/css/jquery.dataTables.css"></link>
+<link rel="stylesheet" type="text/css" href="../css/sweetalert.css"></link>
+</head>
+<body>
+	<script src="../js/jquery-3.2.1.js"></script>
+	<script
+		src="https://cdn.datatables.net/1.10.15/js/jquery.dataTables.min.js"></script>
+	<script src="/loadingmask/jquery.mloading.js"></script>
+	<script src="/js/bootstrap.min.js"></script>
+	<script src="/js/test.js"></script>
+	<script src="/js/sweetalert.min.js"></script>
+
+
+	<header class="navbar navbar-fixed-top" role="banner">
+		<div class="header">
+			<img src="../images/logo2.jpg" alt="logo"></img>
+		</div>
+	</header>
+
+
+	<div class="left-menu row">
+		<div class="col-sm-3">
+			<div class="sidebar-nav">
+				<div class="navbar navbar-default" role="navigation">
+					<ul id="action-list" class="nav navbar-nav">
+						<li action="user"><a href="#"><i
+								class="fa fa-user fa-1.5x item-fa"></i>User </a></li>
+						<li action="cars"><a href="#"><i
+								class="fa fa-car fa-1.5x item-fa"></i>Cars </a></li>
+						<li action="lots"><a href="#"><i
+								class="fa fa-map-marker fa-1.5x item-fa"></i>Lots </a></li>
+						<li action="manager"><a href="#"><i
+								class="fa fa-info fa-1.5x item-fa"></i>Manager</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+		<div id="content" class="col-sm-8"></div>
+
+		<div class="modal fade" id="car_view">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header">
+						<a href="#" data-dismiss="modal" class="class pull-right"><i
+							class="fa fa-times" aria-hidden="true"></i></a>
+						<h3 class="modal-title">
+							<span id="name">Car Details</span>
+						</h3>
+					</div>
+					<div class="modal-body">
+						<div class="row">
+							<div class="col-md-6 product_img">
+								<img src="../images/product.png" class="img-responsive"></img>
+							</div>
+							<div id="cars-details" class="col-md-6 car_content">
+								<h4>
+									Car Brand: <span id="brand"></span>
+								</h4>
+								<h5>
+									Lot : <span id="lot"></span>
+								</h5>
+								<h5>
+									User : <span id="user"></span>
+								</h5>
+								<div class="space-ten"></div>
+								<div class="btn-ground">
+									<button type="button" class="btn btn-primary" id="delete-car">
+										<i class="fa fa-trash"></i> Delete Car
+									</button>
+
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="modal fade" id="insert_view">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header">
+						<a href="#" data-dismiss="modal" class="class pull-right"><i
+							class="fa fa-times" aria-hidden="true"></i></a>
+						<h3 class="modal-title">
+							<span id="name">Insert Car</span>
+						</h3>
+					</div>
+					<div class="modal-body">
+						<div class="row">
+							<div class="col-md-6 product_img">
+							</div>
+							<div id="insert-details" class="col-md-6 car_content">
+								<h4>
+									Car Brand: <span id="brand"></span>
+								</h4>
+								<h5>
+									Lot : <span id="lot"></span>
+								</h5>
+								<h5>
+									User : <span id="user"></span>
+								</h5>
+								<div class="space-ten"></div>
+								<div class="btn-ground">
+									<button type="button" class="btn btn-primary" id="delete-car">
+										<i class="fa fa-trash"></i> Delete Car
+									</button>
+
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+
+		<div class="modal fade" id="user-options">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header-user">
+						<a href="#" data-dismiss="modal" class="class pull-right"><i
+							class="fa fa-times" aria-hidden="true"></i></a>
+						<h3 class="modal-title">
+							<span id="name"></span>
+						</h3>
+					</div>
+					<div class="modal-body">
+						<div class="row">
+							<div class="col-md-6 product_img">
+								<img src="../images/user.png" class="img-responsive"></img>
+							</div>
+							<div id="user-details" class="col-md-6 product_content">
+								<h4>
+									User: <span id="userName"></span>
+								</h4>
+								<h5>
+									First Name : <span id="firstName"></span>
+								</h5>
+								<h5>
+									Last Name : <span id="lastName"></span>
+								</h5>
+								<div class="space-ten"></div>
+								<div class="btn-ground">
+									<button type="button" class="btn btn-primary" id="delete-user">
+										<i class="fa fa-exchange"></i> Delete User
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</body>
+</html>
